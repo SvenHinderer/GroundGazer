@@ -83,9 +83,15 @@ release declares a NumPy 2 dependency, so `pip check` reports a conflict. The se
 
 For [your own recording](#use-your-own-recording), skip this section.
 
-Download `gg.pkl` (1.1 GB) from this repository’s **Releases** page and save it as
-`data/gg.pkl`. Only load trusted pickle files. The commands below verify the SHA-256
-checksum, process all 155 images and compare the output with the reference CSV.
+Download [`gg.pkl`](https://github.com/SvenHinderer/GroundGazer/releases/download/v1.0/gg.pkl) (1.1 GB) from this repository’s **Releases** page and
+save it as `data/gg.pkl`, for example with `curl`.
+
+```bash
+curl -fL -o data/gg.pkl https://github.com/SvenHinderer/GroundGazer/releases/download/v1.0/gg.pkl
+```
+
+Only load trusted pickle files. The commands below verify the SHA-256 checksum, process
+all 155 images and compare the output with the reference CSV.
 
 ```bash
 echo '61ac96ddd8e50a26e7d44667f3db0eafa25454e7650a627baba387474c9f37cb  data/gg.pkl' | sha256sum -c - &&
